@@ -10,4 +10,5 @@
   services.tumbler.enable = true;
   services.thermald.enable = true;
   zramSwap.enable = true;
+  services.udev.packages = with pkgs; [platformio-core.udev openocd stlink];
 }

@@ -21,6 +21,8 @@
         android-tools
         gdb
         rizin
+        nodejs
+        python3
       ];
     };
   };

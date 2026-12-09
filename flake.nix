@@ -49,6 +49,10 @@
       url = "github:kmdtaufik/orca-bin";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    antigravity-nix = {
+      url = "github:jacopone/antigravity-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
     };
@@ -57,6 +61,13 @@
     };
     craft-anything = {
       url = "github:kmdtaufik/craft-anything-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    zed = {
+      url = "github:zed-industries/zed";
+    };
+    droidprefs = {
+      url = "github:kmdtaufik/utils";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

@@ -30,6 +30,7 @@
     waybar.enable = lib.mkEnableOption "waybar";
     wlogout.enable = lib.mkEnableOption "wlogout";
     xsettingsd.enable = lib.mkEnableOption "xsettingsd";
+    zed.enable = lib.mkEnableOption "zed";
     zen.enable = lib.mkEnableOption "zen";
     zoxide.enable = lib.mkEnableOption "zoxide";
     matugen.enable = lib.mkEnableOption "matugen";

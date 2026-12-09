@@ -41,6 +41,8 @@
     inputs.task-master.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.amp.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.omp.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli
+    inputs.droidprefs.packages.${pkgs.stdenv.hostPlatform.system}.default
     gnome-disk-utility
     age
     kicad
@@ -52,5 +54,6 @@
     apksigner
     qbittorrent
     librewolf
+    herdr
   ];
 }

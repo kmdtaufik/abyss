@@ -1,1 +1,1 @@
-{imports = [./nvim.nix];}
+{imports = [./nvim.nix ./zed.nix];}
