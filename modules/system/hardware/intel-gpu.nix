@@ -14,7 +14,7 @@
       extraPackages = with pkgs; [
         intel-media-driver
         intel-vaapi-driver
-        libva-vdpau-driver
+        # libva-vdpau-driver is for VDPAU->VAAPI (not Intel; Intel uses intel-media-driver / intel-vaapi-driver and libvdpau-va-gl)
         libvdpau-va-gl
       ];
     };
