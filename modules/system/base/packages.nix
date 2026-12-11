@@ -47,6 +47,7 @@
   ];
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
   programs = {
+    fuse.enable = true;
     fuse.userAllowOther = true;
     mtr.enable = true;
   };
