@@ -45,7 +45,7 @@
     waybar.enable = false;
     wlogout.enable = false;
     xsettingsd.enable = true;
-    zed.enable = true;
+    zed.enable = false;
     zen.enable = true;
     zoxide.enable = true;
     matugen.enable = false;
