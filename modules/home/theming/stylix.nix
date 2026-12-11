@@ -6,6 +6,7 @@
 }: {
   config = lib.mkIf config.modules.stylix.enable {
     stylix = {
+      enableReleaseChecks = false;
       autoEnable = false;
       targets = {
         fcitx5.enable = false;

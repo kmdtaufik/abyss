@@ -7,6 +7,7 @@
   config = lib.mkIf config.systemModules.stylix.enable {
     stylix = {
       enable = true;
+      enableReleaseChecks = false;
       autoEnable = false;
       polarity = "dark";
       base16Scheme = "${pkgs.base16-schemes}/share/themes/gruvbox-material-dark-hard.yaml";

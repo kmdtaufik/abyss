@@ -68,7 +68,7 @@ in {
           margin = mkLiteral "0px 10px 0px 0px";
         };
       };
-      extraConfig = {
+      settings = {
         modi = "drun,run,filebrowser";
         show-icons = true;
         display-drun = "Apps";
