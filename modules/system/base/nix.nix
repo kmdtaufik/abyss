@@ -2,6 +2,8 @@
   nix = {
     settings = {
       auto-optimise-store = true;
+      min-free = 5 * 1024 * 1024 * 1024;
+      max-free = 15 * 1024 * 1024 * 1024;
       experimental-features = ["nix-command" "flakes"];
       substituters = [
         "https://hyprland.cachix.org"
@@ -18,6 +20,30 @@
         "zed.cachix.org-1:/pHQ6dpMsAZk2DiP4WCL0p9YDNKWj2Q5FL20bNmw1cU="
       ];
     };
+    optimise.automatic = true;
     nixPath = ["nixpkgs=${inputs.nixpkgs}"];
+    channel.enable = false;
+  };
+
+  programs.nh = {
+    enable = true;
+    flake = "/home/kdx/abyss";
+    clean = {
+      enable = true;
+      dates = "weekly";
+      extraArgs = "--keep-since 4d --keep 3";
+    };
+  };
+
+  boot.tmp.cleanOnBoot = true;
+
+  services.journald.settings.Journal = {
+    SystemMaxUse = "100M";
+    MaxRetentionSec = "14day";
+  };
+
+  systemd.coredump.settings.Coredump = {
+    MaxUse = "100M";
+    KeepFree = "1G";
   };
 }
