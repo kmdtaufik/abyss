@@ -8,7 +8,7 @@ in {
   config = lib.mkIf config.modules.niri.enable {
     programs.niri.settings = {
       includes = [
-        (config.lib.niri.include.optional "noctalia.kdl")
+        "noctalia.kdl"
       ];
 
       input = {
